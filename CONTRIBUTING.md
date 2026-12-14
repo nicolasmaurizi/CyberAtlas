@@ -30,3 +30,7 @@ Use concise, factual descriptions and the labels defined in the README. Preserve
 - Paid components and restrictions are disclosed.
 - The resource is not an unnecessary duplicate in the target category.
 - Relative links still resolve, and only Markdown documentation changes are included.
+
+## Scheduled maintenance contributions
+
+Weekly maintenance proposals follow the same inclusion and verification standards as other contributions. Keep each proposed change in a dedicated branch and open a pull request against `main` for human review. Summarize added or updated resources, official source evidence, duplicate checks, and any URLs or access conditions that could not be verified. Do not present an inconclusive HTTP response as a broken link, and do not automatically merge maintenance pull requests.
