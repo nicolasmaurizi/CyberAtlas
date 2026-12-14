@@ -88,3 +88,40 @@ The research category now separates 2025 publications, 2026 publications, update
 - No existing unique URL was intentionally removed; the removed duplicate URL remains represented elsewhere.
 - `LICENSE` was not modified; its SHA-256 remained `669E118A0AC8DBF91D153F288985B5F31DC2DE308C1D11F4004D54DABEDBE84E`.
 - No executable files, dependencies, package managers, workflows, scripts, commits, or pushes were added.
+
+## Weekly maintenance follow-up — December 14, 2026
+
+This is an incremental update to the December 13 audit snapshot above; historical counts and classifications in that snapshot are preserved as originally recorded.
+
+### New resources
+
+Two NIST initial public drafts, reported as published December 11, 2026, were added to `resources/10-research-2025-2026.md`:
+
+- [NIST IR 8605 — Control Overlays for SI Systems](https://csrc.nist.gov/pubs/ir/8605/ipd): methodology for tailoring cybersecurity and privacy controls to AI systems.
+- [NIST IR 8605A — Controls for Securing Predictive SI Systems](https://csrc.nist.gov/pubs/ir/8605/a/ipd): controls for predictive AI systems based on NIST SP 800-53.
+
+Both are English-language, freely accessible initial public drafts rather than final standards. The stated public comment deadline is February 12, 2027. The weekly review used the official NIST publication pages as its evidence; this follow-up did not repeat an independent bulk HTTP crawl.
+
+### Historical URL sample
+
+The December 14 targeted review reported the following three observations:
+
+| Resource | Observation | Classification |
+|---|---|---|
+| [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework) | Official page accessible and relevant. | VERIFIED |
+| [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) | Official page accessible; observed redirect to `/projects/juice-shop`. | REDIRECTED |
+| [CERT.br](https://www.cert.br/) | Official resource accessible; observed redirect to `https://cert.br/`. | REDIRECTED |
+
+These are targeted observations, not proof that the entire catalog is currently reachable. No original URLs were replaced solely because of a redirect.
+
+### Updated running totals
+
+| Measure | After December 14 maintenance |
+|---|---:|
+| Resource entries | 200 |
+| Unique external URLs | 185 |
+| Categories | 10 |
+| Previously unchecked historical URLs reviewed in this follow-up | 3 |
+| Previously unchecked historical URLs still pending | 173 |
+
+The last two rows track the original 176-item unchecked backlog, not the two newly added NIST URLs. They assume the three sampled historical URLs were among that backlog, as reported by the weekly review; this is not a complete re-audit.
