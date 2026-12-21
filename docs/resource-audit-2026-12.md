@@ -125,3 +125,31 @@ These are targeted observations, not proof that the entire catalog is currently 
 | Previously unchecked historical URLs still pending | 173 |
 
 The last two rows track the original 176-item unchecked backlog, not the two newly added NIST URLs. They assume the three sampled historical URLs were among that backlog, as reported by the weekly review; this is not a complete re-audit.
+
+## Weekly maintenance follow-up — December 21, 2026
+
+### New resource
+
+- [NIST IR 8624 — Workshop on Hardware CPE and CVSS Updates](https://csrc.nist.gov/pubs/ir/8624/final): final report published December 14, 2026, summarizing workshop discussions on hardware identification and vulnerability scoring. English; freely accessible. This is a workshop report, not a new standard.
+
+### Historical URL sample
+
+| Resource | Observation | Classification |
+|---|---|---|
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Accessible and relevant according to the scheduled review. | VERIFIED |
+| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Accessible and relevant according to the scheduled review. | VERIFIED |
+| [OverTheWire Wargames](https://overthewire.org/wargames/) | Initial access failure; subsequent targeted check confirmed the official wargames page is accessible and relevant. | VERIFIED |
+
+No broken links were confirmed. Original URLs were retained. The NIST publication and OverTheWire page were independently rechecked during PR preparation; the other two observations are from the scheduled review. No bulk HTTP crawl was performed.
+
+### Updated running totals
+
+| Measure | After December 21 maintenance |
+|---|---:|
+| Resource entries | 201 |
+| Unique external URLs | 186 |
+| Categories | 10 |
+| Historical URLs verified or redirected across both weekly reviews | 6 |
+| Estimated original unchecked backlog remaining | 170 |
+
+The backlog estimate assumes all six distinct sampled URLs belonged to the original 176 unchecked URLs. The historical audit snapshot is preserved. A blank line separating rows in the 2026 research table was also removed to restore consistent Markdown rendering.
