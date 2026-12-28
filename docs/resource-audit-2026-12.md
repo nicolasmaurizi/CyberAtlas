@@ -153,3 +153,33 @@ No broken links were confirmed. Original URLs were retained. The NIST publicatio
 | Estimated original unchecked backlog remaining | 170 |
 
 The backlog estimate assumes all six distinct sampled URLs belonged to the original 176 unchecked URLs. The historical audit snapshot is preserved. A blank line separating rows in the 2026 research table was also removed to restore consistent Markdown rendering.
+
+## Weekly maintenance follow-up — December 28, 2026
+
+### New resource
+
+- [AEGIS-Cloud — Deep Learning for Intrusion Detection and Threat Prediction](https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1984790/full): original research by Rajesh Sambhaji Jagtap and Sujit Nishikant Deshpande, published December 23, 2026, in Frontiers in Computer Science (DOI: 10.3389/fcomp.2026.1984790). English; open access. The paper reports benchmark results for cloud intrusion detection and threat forecasting; autonomous production-cloud containment, response safety, and recovery require further validation.
+
+The publisher's page was independently reviewed during PR preparation to confirm the publication date, access, and scope of the research. The resource was added to the 2026 publication table.
+
+### Historical URL sample
+
+| Resource | Observation | Classification |
+|---|---|---|
+| [OSV](https://osv.dev/) | Official open-source vulnerability database accessible and relevant. | VERIFIED |
+| [SLSA](https://slsa.dev/) | Official software supply-chain security framework accessible and relevant. | VERIFIED |
+| [Cartilha de Segurança para Internet](https://cartilha.cert.br/) | Official CERT.br Portuguese-language internet security guide accessible and relevant. | VERIFIED |
+
+All three official pages were independently rechecked during PR preparation using web retrieval. No broken links were confirmed in this sample, and no existing URL was replaced. No bulk HTTP crawl was performed.
+
+### Updated running totals
+
+| Measure | After December 28 maintenance |
+|---|---:|
+| Resource entries | 202 |
+| Unique external URLs | 187 |
+| Categories | 10 |
+| Historical URLs verified or redirected across the three weekly reviews | 9 |
+| Estimated original unchecked backlog remaining | 167 |
+
+Counts are based on the 201 resource entries and 186 distinct URLs counted across all ten categories before adding the new article. The backlog estimate assumes the nine distinct historical URLs were part of the original 176 unchecked URLs. The original audit snapshot remains unchanged; the sample does not establish the current availability of the entire catalog.
